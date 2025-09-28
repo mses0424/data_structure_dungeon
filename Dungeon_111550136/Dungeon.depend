@@ -1,0 +1,303 @@
+# depslib dependency file v1.0
+1586327094 source:d:\c++\dungeon\dungeon\dungeon.cpp
+	"Dungeon.h"
+
+1586326232 d:\c++\dungeon\dungeon\dungeon.h
+	<iostream>
+	<string>
+	<vector>
+	<exception>
+	"Player.h"
+	"Monster.h"
+	"NPC.h"
+	"Room.h"
+	"Record.h"
+
+1586326232 d:\c++\dungeon\dungeon\player.h
+	<iostream>
+	<string>
+	<vector>
+	"GameCharacter.h"
+	"Room.h"
+	"Item.h"
+
+1586326232 d:\c++\dungeon\dungeon\gamecharacter.h
+	<iostream>
+	<string>
+	"Object.h"
+
+1586326232 d:\c++\dungeon\dungeon\object.h
+	<iostream>
+	<string>
+	<vector>
+
+1586326232 d:\c++\dungeon\dungeon\room.h
+	<iostream>
+	<string>
+	<vector>
+	"Object.h"
+
+1586326232 d:\c++\dungeon\dungeon\item.h
+	<iostream>
+	<string>
+	<vector>
+	"Object.h"
+	"Player.h"
+
+1586326232 d:\c++\dungeon\dungeon\monster.h
+	<iostream>
+	<string>
+	<vector>
+	"GameCharacter.h"
+	"Player.h"
+
+1586326232 d:\c++\dungeon\dungeon\npc.h
+	<iostream>
+	<string>
+	<vector>
+	"GameCharacter.h"
+	"Player.h"
+	"Item.h"
+
+1586412914 d:\c++\dungeon\dungeon\record.h
+	<iostream>
+	<fstream>
+	<vector>
+	<sstream>
+	<utility>
+	"Item.h"
+	"Monster.h"
+	"NPC.h"
+	"Player.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\gamecharacter.cpp
+	"GameCharacter.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\item.cpp
+	"Item.h"
+
+1586761373 source:d:\c++\dungeon\dungeon\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	"Dungeon.h"
+	"Item.h"
+	"Monster.h"
+	"NPC.h"
+	"Player.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\monster.cpp
+	"Monster.h"
+
+1586760713 source:d:\c++\dungeon\dungeon\npc.cpp
+	"NPC.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\object.cpp
+	"Object.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\player.cpp
+	"Player.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\record.cpp
+	"Record.h"
+
+1586326232 source:d:\c++\dungeon\dungeon\room.cpp
+	"Room.h"
+
+1681284144 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\record.cpp
+	"Record.h"
+
+1681285055 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\record.h
+	<iostream>
+	<fstream>
+	<vector>
+	<sstream>
+	"Item.h"
+	"Monster.h"
+	"NPC.h"
+	"Yourpokemon.h"
+
+1681286176 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\item.h
+	<iostream>
+	<string>
+	"Object.h"
+	"Yourpokemon.h"
+
+1681290014 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\object.h
+	<iostream>
+	<string>
+
+1681284693 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\monster.h
+	<iostream>
+	<string>
+	<vector>
+	"Pokemon.h"
+	"Yourpokemon.h"
+
+1681288291 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\npc.h
+	<iostream>
+	<string>
+	<vector>
+	"Yourpokemon.h"
+	"Pokemon.h"
+	"Item.h"
+
+1681284746 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\player.h
+	<iostream>
+	<string>
+	<vector>
+	"Pokemon.h"
+	"Room.h"
+	"Item.h"
+
+1681284209 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\room.h
+	<iostream>
+	<string>
+	<vector>
+	"Object.h"
+
+1681289423 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\yourpokemon.h
+	<iostream>
+	<string>
+	<vector>
+	"Pokemon.h"
+	"Room.h"
+	"Item.h"
+
+1681395160 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\pokemon.h
+	<iostream>
+	<string>
+	"Object.h"
+
+1681284212 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\room.cpp
+	"Room.h"
+
+1681286218 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\item.cpp
+	"Item.h"
+
+1681285039 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	"Dungeon.h"
+	"Item.h"
+	"Monster.h"
+	"NPC.h"
+	"Yourpokemon.h"
+
+1681286766 c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\dungeon.h
+	<iostream>
+	<string>
+	<vector>
+	<exception>
+	"Yourpokemon.h"
+	"Monster.h"
+	"NPC.h"
+	"Room.h"
+
+1681286240 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\object.cpp
+	"Object.h"
+
+1681397657 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\dungeon.cpp
+	"Dungeon.h"
+
+1681395430 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\monster.cpp
+	"Monster.h"
+
+1681398401 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\npc.cpp
+	"NPC.h"
+
+1681394696 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\pokemon.cpp
+	"Pokemon.h"
+
+1681397554 source:c:\users\user\onedrive\桌面\[dungeon] template (6)\dungeon\yourpokemon.cpp
+	"Yourpokemon.h"
+
+1681286218 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\item.cpp
+	"Item.h"
+
+1681286176 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\item.h
+	<iostream>
+	<string>
+	"Object.h"
+	"Yourpokemon.h"
+
+1681290014 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\object.h
+	<iostream>
+	<string>
+
+1681405495 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\yourpokemon.h
+	<iostream>
+	<string>
+	<vector>
+	"Pokemon.h"
+	"Room.h"
+	"Item.h"
+
+1681395160 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\pokemon.h
+	<iostream>
+	<string>
+	"Object.h"
+
+1681403175 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\room.h
+	<iostream>
+	<string>
+	<vector>
+	"Object.h"
+
+1681285039 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\main.cpp
+	<iostream>
+	<string>
+	<vector>
+	"Dungeon.h"
+	"Item.h"
+	"Monster.h"
+	"NPC.h"
+	"Yourpokemon.h"
+
+1681286766 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\dungeon.h
+	<iostream>
+	<string>
+	<vector>
+	<exception>
+	"Yourpokemon.h"
+	"Monster.h"
+	"NPC.h"
+	"Room.h"
+
+1681403176 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\monster.h
+	<iostream>
+	<string>
+	<vector>
+	"Pokemon.h"
+	"Yourpokemon.h"
+
+1681403176 c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\npc.h
+	<iostream>
+	<string>
+	<vector>
+	"Yourpokemon.h"
+	"Pokemon.h"
+	"Item.h"
+
+1681408230 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\monster.cpp
+	"Monster.h"
+
+1681473844 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\npc.cpp
+	"NPC.h"
+
+1681286240 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\object.cpp
+	"Object.h"
+
+1681394696 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\pokemon.cpp
+	"Pokemon.h"
+
+1681284212 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\room.cpp
+	"Room.h"
+
+1681398515 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\yourpokemon.cpp
+	"Yourpokemon.h"
+
+1681466461 source:c:\users\user\onedrive\桌面\hw1_111550136\dungeon_111550136\dungeon.cpp
+	"Dungeon.h"
+
